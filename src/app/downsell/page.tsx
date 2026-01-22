@@ -117,7 +117,7 @@ export default function DownsellPage() {
             <a href="#" className="w-full max-w-lg mx-auto block">
               <Button
                 size="lg"
-                className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-green-500 to-green-400 hover:from-green-600 hover:to-green-500 hover:scale-105 transition-transform duration-300 ease-in-out animate-pulse-subtle"
+                className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-green-700 to-green-600 hover:from-green-800 hover:to-green-700 hover:scale-105 transition-transform duration-300 ease-in-out animate-pulse-subtle"
               >
                 QUERO MEU KIT DE EMERGÊNCIA AGORA
               </Button>
@@ -140,7 +140,7 @@ export default function DownsellPage() {
                        <a href="#" className="w-full">
                           <Button
                             size="lg"
-                            className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-green-500 to-green-400 hover:from-green-600 hover:to-green-500 hover:scale-105 transition-transform duration-300 ease-in-out"
+                            className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-green-700 to-green-600 hover:from-green-800 hover:to-green-700 hover:scale-105 transition-transform duration-300 ease-in-out"
                           >
                             SIM, EU QUERO O KIT POR R$19,90
                           </Button>

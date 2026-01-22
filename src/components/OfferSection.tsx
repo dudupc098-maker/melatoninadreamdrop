@@ -116,7 +116,7 @@ export function OfferSection() {
                 </div>
 
                 <a href={offer.checkoutUrl} className="w-full">
-                  <Button className="w-full bg-gradient-to-r from-green-600 to-green-500 hover:from-green-700 hover:to-green-600 text-white font-bold py-7 text-xl rounded-full uppercase shadow-lg hover:scale-105 transition-transform duration-300">
+                  <Button className="w-full bg-gradient-to-r from-green-700 to-green-600 hover:from-green-800 hover:to-green-700 text-white font-bold py-7 text-xl rounded-full uppercase shadow-lg hover:scale-105 transition-transform duration-300">
                     {offer.ctaText}
                   </Button>
                 </a>
