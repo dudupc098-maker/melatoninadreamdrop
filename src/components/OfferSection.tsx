@@ -36,7 +36,7 @@ const offers = [
     shipping: "Frete Grátis para todo o Brasil",
     ctaText: "Comprar agora",
     isMostSold: true,
-    badge: "MAIS VENDIDO",
+    badge: null,
   },
   {
     title: "COMPRE 3 LEVE 5",
