@@ -1,4 +1,4 @@
-import { AnvisaSealIcon } from '@/components/icons/AnvisaSealIcon';
+import Image from 'next/image';
 
 export function AnvisaSection() {
   return (
@@ -6,7 +6,13 @@ export function AnvisaSection() {
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-12">
           <div className="flex-shrink-0 opacity-0 animate-fade-in-right">
-            <AnvisaSealIcon className="w-32 h-32 md:w-40 md:h-40" />
+            <Image
+              src="https://nutraadslife.com.br/wp-content/uploads/2025/05/4-de-mai.-de-2025-15_09_39.png"
+              alt="Selo de Aprovado pela ANVISA"
+              width={160}
+              height={160}
+              className="w-32 h-32 md:w-40 md:h-40"
+            />
           </div>
           <div className="text-center md:text-left opacity-0 animate-fade-in-left">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-4 font-headline">
