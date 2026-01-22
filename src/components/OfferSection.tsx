@@ -20,7 +20,8 @@ const offers = [
     shipping: "Kit sem Frete Grátis",
     ctaText: "Comprar agora",
     isMostSold: false,
-    badge: null
+    badge: null,
+    checkoutUrl: "https://pay.youshop.com.br/VTRNGJDTQCDV0WIY?aff=UWI2CHHORXOKLABQ"
   },
   {
     title: "COMPRE 2 LEVE 3",
@@ -37,6 +38,7 @@ const offers = [
     ctaText: "Comprar agora",
     isMostSold: true,
     badge: "MAIS VENDIDO",
+    checkoutUrl: "https://pay.youshop.com.br/VTRNGJDTQCDV0WIY?aff=UWI2CHHORXOKLABQ"
   },
   {
     title: "COMPRE 3 LEVE 5",
@@ -53,6 +55,7 @@ const offers = [
     ctaText: "Comprar agora",
     isMostSold: false,
     badge: "MAIS ECONÔMICO",
+    checkoutUrl: "https://pay.youshop.com.br/VTRNGJDTQCDV0WIY?aff=UWI2CHHORXOKLABQ"
   },
 ];
 
@@ -112,9 +115,11 @@ export function OfferSection() {
                   <p className="text-sm text-gray-500 font-semibold">{offer.installments}</p>
                 </div>
 
-                <Button className="w-full bg-gradient-to-r from-green-600 to-green-500 hover:from-green-700 hover:to-green-600 text-white font-bold py-7 text-xl rounded-full uppercase shadow-lg hover:scale-105 transition-transform duration-300">
-                  {offer.ctaText}
-                </Button>
+                <a href={offer.checkoutUrl} className="w-full">
+                  <Button className="w-full bg-gradient-to-r from-green-600 to-green-500 hover:from-green-700 hover:to-green-600 text-white font-bold py-7 text-xl rounded-full uppercase shadow-lg hover:scale-105 transition-transform duration-300">
+                    {offer.ctaText}
+                  </Button>
+                </a>
 
                 <div className="text-xs text-gray-500 space-y-2 mt-6 border-t border-gray-200 pt-4 w-full">
                     <div className="flex items-center justify-center gap-2">
