@@ -11,7 +11,7 @@ const offers = [
     duration: "DURAÇÃO DE 1 MÊS",
     secondarySeal: "Valor Individual",
     image: { 
-      src: "https://picsum.photos/seed/gummies1/200/200",
+      src: "https://i.imgur.com/TJh6elz.jpeg",
       alt: "1 pote de Melaton Gummies",
       hint: "product bottle"
     },
@@ -27,7 +27,7 @@ const offers = [
     duration: "DURAÇÃO DE 3 MESES",
     secondarySeal: null,
     image: { 
-      src: "https://picsum.photos/seed/gummies3/300/200",
+      src: "https://i.imgur.com/qGozJwh.png",
       alt: "3 potes de Melaton Gummies",
       hint: "product bottles"
     },
@@ -43,7 +43,7 @@ const offers = [
     duration: "DURAÇÃO DE 5 MESES",
     secondarySeal: null,
     image: { 
-      src: "https://picsum.photos/seed/gummies5/400/200",
+      src: "https://i.imgur.com/Gb1kap8.png",
       alt: "5 potes de Melaton Gummies",
       hint: "product bottles"
     },
