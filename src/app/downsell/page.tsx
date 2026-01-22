@@ -1,7 +1,8 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { AlertTriangle, ArrowRight, BookOpenCheck, XCircle } from 'lucide-react';
+import { AlertTriangle, ArrowRight, XCircle } from 'lucide-react';
 import type { Metadata } from 'next';
+import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'Sua Última Chance - Oferta Especial',
@@ -12,18 +13,22 @@ const ebooks = [
   {
     title: 'Protocolo 21 Noites Sem Insônia',
     description: 'Um passo a passo prático para reorganizar seu sono e restaurar seu descanso em até 3 semanas.',
+    image: 'https://cakto-upsell.b-cdn.net/uploads/e4c6aa3b-a8e6-4c70-989f-6ae51876c106.png',
   },
   {
     title: '10 Chás Naturais Para Dormir Mais Rápido',
     description: 'Receitas simples e acessíveis com ingredientes naturais para induzir um sono tranquilo e reparador.',
+    image: 'https://cakto-upsell.b-cdn.net/uploads/cd235efa-8ce7-4453-8e30-32bf5444f95a.png',
   },
   {
     title: '7 Hábitos Naturais Para Dormir Profundamente',
     description: 'Pequenas mudanças diárias que geram um impacto real e duradouro na qualidade do seu sono.',
+    image: 'https://cakto-upsell.b-cdn.net/uploads/098b52a8-2515-4cae-9ab8-78fa27849ac0.png',
   },
   {
     title: 'O Erro Noturno Que Está Sabotando Seu Sono',
     description: 'Descubra e elimine um hábito comum que, sem que você perceba, está arruinando suas noites.',
+    image: 'https://cakto-upsell.b-cdn.net/uploads/0d612406-6aee-43b0-ad15-b0fd062c507f.png',
   },
 ];
 
@@ -61,16 +66,26 @@ export default function DownsellPage() {
               {ebooks.map((ebook, index) => (
                 <Card
                   key={index}
-                  className="bg-card border border-primary/20 rounded-xl flex flex-col text-center opacity-0 animate-fade-in-up"
+                  className="bg-card border border-primary/20 rounded-xl flex flex-col text-center opacity-0 animate-fade-in-up overflow-hidden"
                   style={{ animationDelay: `${index * 150}ms` }}
                 >
-                  <CardHeader className="pt-6">
-                    <BookOpenCheck className="h-10 w-10 mx-auto text-primary" />
-                    <CardTitle className="text-lg font-bold text-white mt-4">{ebook.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-sm text-white/70"></p>
-                  </CardContent>
+                  <div className="relative w-full aspect-[3/4]">
+                    <Image
+                      src={ebook.image}
+                      alt={ebook.title}
+                      fill
+                      className="object-cover"
+                      data-ai-hint="ebook cover"
+                    />
+                  </div>
+                  <div className="p-6 flex flex-col flex-grow">
+                    <CardHeader className="p-0 mb-4">
+                      <CardTitle className="text-lg font-bold text-white min-h-[2.5rem] flex items-center justify-center">{ebook.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent className="p-0 flex-grow">
+                      <p className="text-sm text-white/70">{ebook.description}</p>
+                    </CardContent>
+                  </div>
                 </Card>
               ))}
             </div>
