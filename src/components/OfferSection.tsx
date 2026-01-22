@@ -55,7 +55,7 @@ const offers = [
     ctaText: "Comprar agora",
     isMostSold: false,
     badge: "MAIS ECONÔMICO",
-    checkoutUrl: "https://pay.youshop.com.br/VTRNGJDTQCDV0WIY?aff=UWI2CHHORXOKLABQ"
+    checkoutUrl: "https://pay.youshop.com.br/JN52TZNWT13RXTZU?aff=UWI2CHHORXOKLABQ"
   },
 ];
 
