@@ -38,7 +38,7 @@ const offers = [
     ctaText: "Comprar agora",
     isMostSold: true,
     badge: "MAIS VENDIDO",
-    checkoutUrl: "https://pay.youshop.com.br/VTRNGJDTQCDV0WIY?aff=UWI2CHHORXOKLABQ"
+    checkoutUrl: "https://pay.youshop.com.br/JQPQARJKZ28ZK7JU?aff=UWI2CHHORXOKLABQ"
   },
   {
     title: "COMPRE 3 LEVE 5",
