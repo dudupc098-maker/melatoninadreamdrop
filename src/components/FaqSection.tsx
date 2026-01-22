@@ -44,12 +44,14 @@ export function FaqSection() {
                 </Accordion>
                 <div className="mt-12 flex justify-center">
                     <div className="w-full max-w-lg">
-                        <Button
-                          size="lg"
-                          className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-[#C62828] to-[#FF3B3B] hover:scale-105 transition-transform duration-300 ease-in-out"
-                        >
-                          REJEITAR OFERTA EXCLUSIVA 😔
-                        </Button>
+                        <a href="/downsell" className="w-full block">
+                            <Button
+                              size="lg"
+                              className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-[#C62828] to-[#FF3B3B] hover:scale-105 transition-transform duration-300 ease-in-out"
+                            >
+                              REJEITAR OFERTA EXCLUSIVA 😔
+                            </Button>
+                        </a>
                     </div>
                 </div>
             </div>
