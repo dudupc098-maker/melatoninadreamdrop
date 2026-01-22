@@ -44,7 +44,7 @@ export default function DownsellPage() {
         <section className="py-16 md:py-20 text-center">
           <div className="container mx-auto px-4 relative z-10">
             <h1 className="text-4xl md:text-5xl font-extrabold mb-4 font-headline opacity-0 animate-fade-in-down">
-              <span className="text-primary">Espere!</span> Antes de você ir...
+              ESPERE! Você realmente quer perder uma oportunidade única?!
             </h1>
             <p className="text-lg md:text-xl text-primary-foreground/80 mb-8 max-w-3xl mx-auto opacity-0 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
               Eu entendo que a oferta anterior talvez não fosse para você. Mas eu realmente quero te ajudar a dormir melhor. Por isso, preparei algo <strong className="text-yellow-400">simples, rápido e de acesso imediato</strong>.
