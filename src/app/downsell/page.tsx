@@ -47,7 +47,7 @@ export default function DownsellPage() {
               <span className="text-primary">ESPERE!</span> Você realmente quer perder uma oportunidade única?!
             </h1>
             <p className="text-lg md:text-xl text-primary-foreground/80 mb-8 max-w-3xl mx-auto opacity-0 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-              Eu entendo que a oferta anterior talvez não fosse para você. Mas eu realmente quero te ajudar a dormir melhor. Por isso, preparei algo <strong className="text-yellow-400">simples, rápido e de acesso imediato</strong>.
+              Se você pensou “não quero cápsulas” ou “isso tá muito caro”, eu <strong className="text-yellow-400">REALMENTE</strong> entendo. Por isso esta é uma opção mais simples, digital e com preço reduzido, criada exatamente para esse momento.
             </p>
           </div>
         </section>
