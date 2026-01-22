@@ -69,7 +69,7 @@ export default function DownsellPage() {
                     <CardTitle className="text-lg font-bold text-white mt-4">{ebook.title}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-sm text-white/70">{ebook.description}</p>
+                    <p className="text-sm text-white/70"></p>
                   </CardContent>
                 </Card>
               ))}
