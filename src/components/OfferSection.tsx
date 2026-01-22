@@ -36,7 +36,7 @@ const offers = [
     shipping: "Frete Grátis para todo o Brasil",
     ctaText: "Comprar agora",
     isMostSold: true,
-    badge: null,
+    badge: "MAIS VENDIDO",
   },
   {
     title: "COMPRE 3 LEVE 5",
@@ -76,9 +76,6 @@ export function OfferSection() {
               )}
               style={{ animationDelay: `${index * 200}ms` }}
             >
-              {offer.badge && (
-                <Badge className="absolute top-2 left-1/2 -translate-x-1/2 font-bold text-sm py-1 px-4 rounded-full z-10 bg-yellow-400 text-black">{offer.badge}</Badge>
-              )}
               <CardHeader className="text-center pt-8 px-4">
                 <CardTitle className="text-2xl font-extrabold text-gray-800 uppercase">{offer.title}</CardTitle>
                 <div className="flex flex-col items-center justify-center gap-2 text-sm font-semibold mt-2">
@@ -86,6 +83,11 @@ export function OfferSection() {
                         <Calendar className="w-4 h-4 mr-2" />
                         <span>{offer.duration}</span>
                     </Badge>
+                    {offer.badge && (
+                      <Badge className="bg-yellow-400 text-purple-900 border-transparent uppercase">
+                        {offer.badge}
+                      </Badge>
+                    )}
                     {offer.secondarySeal && (
                         <Badge className="bg-primary text-primary-foreground border-transparent">{offer.secondarySeal}</Badge>
                     )}
