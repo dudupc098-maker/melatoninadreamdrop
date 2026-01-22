@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const ebooks = [
   {
     title: 'Protocolo 21 Noites Sem Insônia',
-    description: 'Um passo a passo prático para reorganizar seu sono e restaurar seu descanso em até 3 semanas.',
+    description: '',
     image: 'https://cakto-upsell.b-cdn.net/uploads/e4c6aa3b-a8e6-4c70-989f-6ae51876c106.png',
   },
   {
@@ -83,7 +83,7 @@ export default function DownsellPage() {
                       <CardTitle className="text-lg font-bold text-white min-h-[2.5rem] flex items-center justify-center">{ebook.title}</CardTitle>
                     </CardHeader>
                     <CardContent className="p-0 flex-grow">
-                      <p className="text-sm text-white/70">{ebook.description}</p>
+                      {ebook.description && <p className="text-sm text-white/70">{ebook.description}</p>}
                     </CardContent>
                   </div>
                 </Card>
