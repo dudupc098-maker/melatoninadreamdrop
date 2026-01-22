@@ -91,6 +91,10 @@ export default function DownsellPage() {
                 </Card>
               ))}
             </div>
+            <div className="mt-12 text-center opacity-0 animate-fade-in-up" style={{ animationDelay: '0.5s' }}>
+              <p className="text-xl text-white/80">Valor Total do Kit que você está recebendo:</p>
+              <p className="text-4xl font-extrabold text-yellow-400 my-2">R$67,00</p>
+            </div>
           </div>
         </section>
 
