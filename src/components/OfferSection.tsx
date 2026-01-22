@@ -116,7 +116,7 @@ export function OfferSection() {
                   {offer.installments && <p className="text-sm text-white/80 font-semibold">{offer.installments}</p>}
                 </div>
 
-                <Button className="w-full bg-gradient-to-r from-green-500 to-green-400 hover:from-green-600 hover:to-green-500 text-white font-bold py-7 text-xl rounded-full uppercase shadow-lg hover:scale-105 transition-transform duration-300">
+                <Button className="w-full bg-gradient-to-r from-green-600 to-green-500 hover:from-green-700 hover:to-green-600 text-white font-bold py-7 text-xl rounded-full uppercase shadow-lg hover:scale-105 transition-transform duration-300">
                   {offer.ctaText}
                 </Button>
 

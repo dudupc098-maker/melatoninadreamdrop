@@ -6,7 +6,7 @@ export function DynamicSleepTip() {
   return (
     <Button
       size="lg"
-      className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-[#2ecc10] to-[#7CFF2B] hover:scale-105 transition-transform duration-300 ease-in-out animate-pulse-subtle"
+      className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-green-600 to-green-500 hover:from-green-700 hover:to-green-600 hover:scale-105 transition-transform duration-300 ease-in-out animate-pulse-subtle"
     >
       QUERO DORMIR MELHOR AGORA!
     </Button>
