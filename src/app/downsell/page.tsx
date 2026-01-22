@@ -109,7 +109,7 @@ export default function DownsellPage() {
               <span className="text-3xl md:text-4xl text-white/50 line-through">R$67,00</span>
               <ArrowRight className="h-8 w-8 text-yellow-400" />
               <div className="bg-yellow-400 text-purple-900 font-extrabold p-4 rounded-lg">
-                <span className="text-sm">PAGAMENTO ÚNICO DE</span>
+                <span className="text-sm">SOMENTE NESTA PÁGINA:</span>
                 <p className="text-5xl md:text-6xl">R$19,90</p>
               </div>
             </div>
