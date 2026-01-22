@@ -103,7 +103,7 @@ export default function DownsellPage() {
           <div className="container mx-auto px-4 text-center">
             <h3 className="text-2xl md:text-3xl font-bold text-yellow-400 mb-4 font-headline">OFERTA FINAL E EXCLUSIVA</h3>
             <p className="text-lg text-white mb-4">
-              Tenha acesso a todo este material, que normalmente custaria R$67,00...
+              Você está a um passo de sair e perder um material que normalmente custa R$67,00. Hoje, somente nesta página, você pode acessar tudo por apenas R$19,90.
             </p>
             <div className="flex justify-center items-center gap-4 my-8">
               <span className="text-3xl md:text-4xl text-white/50 line-through">R$67,00</span>
