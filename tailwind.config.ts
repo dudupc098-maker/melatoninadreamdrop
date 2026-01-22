@@ -108,6 +108,10 @@ export default {
           from: { opacity: '0', transform: 'translateX(20px)' },
           to: { opacity: '1', transform: 'translateX(0)' },
         },
+        'pulse-subtle': {
+          '0%, 100%': { transform: 'scale(1)' },
+          '50%': { transform: 'scale(1.03)' },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
@@ -117,6 +121,7 @@ export default {
         'fade-in-up': 'fade-in-up 0.6s ease-out forwards',
         'fade-in-left': 'fade-in-left 1s ease-out forwards',
         'fade-in-right': 'fade-in-right 1s ease-out forwards',
+        'pulse-subtle': 'pulse-subtle 2s infinite ease-in-out',
       },
     },
   },
