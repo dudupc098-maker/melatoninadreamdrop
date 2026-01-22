@@ -84,7 +84,7 @@ export default function DownsellPage() {
                     </CardHeader>
                     <CardContent className="p-0 pt-2">
                        <p className="font-semibold text-yellow-400">
-                        Valor individual: R$ {ebook.price}
+                         R$ {ebook.price}
                       </p>
                     </CardContent>
                   </div>
