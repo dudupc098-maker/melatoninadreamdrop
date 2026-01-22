@@ -17,17 +17,17 @@ const ebooks = [
   },
   {
     title: '10 Chás Naturais Para Dormir Mais Rápido',
-    description: 'Receitas simples e acessíveis com ingredientes naturais para induzir um sono tranquilo e reparador.',
+    description: '',
     image: 'https://cakto-upsell.b-cdn.net/uploads/cd235efa-8ce7-4453-8e30-32bf5444f95a.png',
   },
   {
     title: '7 Hábitos Naturais Para Dormir Profundamente',
-    description: 'Pequenas mudanças diárias que geram um impacto real e duradouro na qualidade do seu sono.',
+    description: '',
     image: 'https://cakto-upsell.b-cdn.net/uploads/098b52a8-2515-4cae-9ab8-78fa27849ac0.png',
   },
   {
     title: 'O Erro Noturno Que Está Sabotando Seu Sono',
-    description: 'Descubra e elimine um hábito comum que, sem que você perceba, está arruinando suas noites.',
+    description: '',
     image: 'https://cakto-upsell.b-cdn.net/uploads/0d612406-6aee-43b0-ad15-b0fd062c507f.png',
   },
 ];
