@@ -12,22 +12,22 @@ export const metadata: Metadata = {
 const ebooks = [
   {
     title: 'Protocolo 21 Noites Sem Insônia',
-    description: '',
+    price: '29,90',
     image: 'https://cakto-upsell.b-cdn.net/uploads/e4c6aa3b-a8e6-4c70-989f-6ae51876c106.png',
   },
   {
     title: '10 Chás Naturais Para Dormir Mais Rápido',
-    description: '',
+    price: '14,90',
     image: 'https://cakto-upsell.b-cdn.net/uploads/cd235efa-8ce7-4453-8e30-32bf5444f95a.png',
   },
   {
     title: '7 Hábitos Naturais Para Dormir Profundamente',
-    description: '',
+    price: '12,90',
     image: 'https://cakto-upsell.b-cdn.net/uploads/098b52a8-2515-4cae-9ab8-78fa27849ac0.png',
   },
   {
     title: 'O Erro Noturno Que Está Sabotando Seu Sono',
-    description: '',
+    price: '9,30',
     image: 'https://cakto-upsell.b-cdn.net/uploads/0d612406-6aee-43b0-ad15-b0fd062c507f.png',
   },
 ];
@@ -79,11 +79,13 @@ export default function DownsellPage() {
                     />
                   </div>
                   <div className="p-6 flex flex-col flex-grow">
-                    <CardHeader className="p-0 mb-4">
+                    <CardHeader className="p-0">
                       <CardTitle className="text-lg font-bold text-white min-h-[2.5rem] flex items-center justify-center">{ebook.title}</CardTitle>
                     </CardHeader>
-                    <CardContent className="p-0 flex-grow">
-                      {ebook.description && <p className="text-sm text-white/70">{ebook.description}</p>}
+                    <CardContent className="p-0 pt-2">
+                       <p className="font-semibold text-yellow-400">
+                        Valor individual: R$ {ebook.price}
+                      </p>
                     </CardContent>
                   </div>
                 </Card>
