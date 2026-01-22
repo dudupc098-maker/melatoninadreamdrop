@@ -7,7 +7,7 @@ export function AnvisaSection() {
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-12">
           <div className="flex-shrink-0 opacity-0 animate-fade-in-right">
             <Image
-              src="https://nutraadslife.com.br/wp-content/uploads/2025/05/4-de-mai.-de-2025-15_09_39.png"
+              src="https://i.imgur.com/h7DADCR.png"
               alt="Selo de Aprovado pela ANVISA"
               width={160}
               height={160}

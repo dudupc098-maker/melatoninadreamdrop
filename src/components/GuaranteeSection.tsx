@@ -15,7 +15,7 @@ export function GuaranteeSection() {
           </div>
           <div className="flex-shrink-0 opacity-0 animate-fade-in-left md:order-1">
             <Image
-              src="https://nutraadslife.com.br/wp-content/uploads/2025/05/4-de-mai.-de-2025-15_09_39.png"
+              src="https://i.imgur.com/h7DADCR.png"
               alt="Selo de Garantia de 60 dias"
               width={160}
               height={160}
