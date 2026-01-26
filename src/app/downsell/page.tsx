@@ -54,11 +54,21 @@ export default function DownsellPage() {
             <p className="text-lg md:text-xl text-primary-foreground/80 mb-8 max-w-3xl mx-auto opacity-0 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
               Se você pensou <strong className="font-bold">“não quero cápsulas”</strong> ou <strong className="font-bold">“isso tá muito caro”</strong>, eu <strong className="text-yellow-400">REALMENTE</strong> entendo. Por isso esta é uma opção mais simples, digital e com preço reduzido, criada exatamente para esse momento.
             </p>
+            <div className="mt-8 opacity-0 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
+                <a href="#kit-emergencia" className="w-full max-w-lg mx-auto block">
+                <Button
+                    size="lg"
+                    className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-green-700 to-green-600 hover:from-green-800 hover:to-green-700 hover:scale-105 transition-transform duration-300 ease-in-out animate-pulse-subtle"
+                >
+                    QUERO ESSA ÚLTIMA OPORTUNIDADE!
+                </Button>
+                </a>
+            </div>
           </div>
         </section>
 
         {/* Ebooks Section */}
-        <section className="py-12 md:py-16 bg-card/50">
+        <section id="kit-emergencia" className="py-12 md:py-16 bg-card/50">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl md:text-4xl font-bold text-center text-white mb-2 font-headline">Apresento o <span className="text-primary">Kit de Emergência do Sono</span></h2>
             <p className="text-center text-lg text-white/80 mb-12">Sua solução 100% digital para noites de sono perfeitas, com acesso instantâneo.</p>
