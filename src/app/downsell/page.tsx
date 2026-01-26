@@ -124,7 +124,7 @@ export default function DownsellPage() {
               </div>
             </div>
             
-            <a href="#oferta-final" className="w-full max-w-lg mx-auto block">
+            <a href="https://pay.cakto.com.br/b3ixg5d_737333" className="w-full max-w-lg mx-auto block">
               <Button
                 size="lg"
                 className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-green-700 to-green-600 hover:from-green-800 hover:to-green-700 hover:scale-105 transition-transform duration-300 ease-in-out animate-pulse-subtle"
@@ -147,7 +147,7 @@ export default function DownsellPage() {
             </div>
              <div className="mt-12 flex justify-center">
                     <div className="w-full max-w-lg px-4">
-                       <a href="#oferta-final" className="w-full">
+                       <a href="https://pay.cakto.com.br/b3ixg5d_737333" className="w-full">
                           <Button
                             size="lg"
                             className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-green-700 to-green-600 hover:from-green-800 hover:to-green-700 hover:scale-105 transition-transform duration-300 ease-in-out"
