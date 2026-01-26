@@ -52,7 +52,7 @@ export default function DownsellPage() {
               <span className="text-primary">ESPERE!</span> Você realmente quer perder uma oportunidade única?!
             </h1>
             <p className="text-lg md:text-xl text-primary-foreground/80 mb-8 max-w-3xl mx-auto opacity-0 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-              Se você pensou <strong>“não quero cápsulas”</strong> ou <strong>“isso tá muito caro”</strong>, eu <strong className="text-yellow-400">REALMENTE</strong> entendo. Por isso esta é uma opção mais simples, digital e com preço reduzido, criada exatamente para esse momento.
+              Se você pensou <strong className="font-bold">“não quero cápsulas”</strong> ou <strong className="font-bold">“isso tá muito caro”</strong>, eu <strong className="text-yellow-400">REALMENTE</strong> entendo. Por isso esta é uma opção mais simples, digital e com preço reduzido, criada exatamente para esse momento.
             </p>
           </div>
         </section>
@@ -60,7 +60,7 @@ export default function DownsellPage() {
         {/* Ebooks Section */}
         <section className="py-12 md:py-16 bg-card/50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl md:text-4xl font-bold text-center text-white mb-2 font-headline">Apresento o Kit de Emergência do Sono</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-center text-white mb-2 font-headline">Apresento o <span className="text-primary">Kit de Emergência do Sono</span></h2>
             <p className="text-center text-lg text-white/80 mb-12">Sua solução 100% digital para noites de sono perfeitas, com acesso instantâneo.</p>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
               {ebooks.map((ebook, index) => (
