@@ -72,7 +72,7 @@ export default function DownsellPage() {
           <div className="container mx-auto px-4">
             <h2 className="text-3xl md:text-4xl font-bold text-center text-white mb-2 font-headline">Apresento o <span className="text-primary">Kit de Emergência do Sono</span></h2>
             <p className="text-center text-lg text-white/80 mb-12">Sua solução 100% digital para noites de sono perfeitas, com acesso instantâneo.</p>
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8 max-w-6xl mx-auto">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 max-w-6xl mx-auto">
               {ebooks.map((ebook, index) => (
                 <Card
                   key={index}
@@ -88,9 +88,9 @@ export default function DownsellPage() {
                       data-ai-hint="ebook cover"
                     />
                   </div>
-                  <div className="p-6 flex flex-col flex-grow">
+                  <div className="p-4 flex flex-col flex-grow">
                     <CardHeader className="p-0">
-                      <CardTitle className="text-lg font-bold text-white min-h-[2.5rem] flex items-center justify-center">{ebook.title}</CardTitle>
+                      <CardTitle className="text-base font-bold text-white min-h-[3rem] flex items-center justify-center md:text-lg">{ebook.title}</CardTitle>
                     </CardHeader>
                     <CardContent className="p-0 pt-2">
                        <p className="font-semibold text-yellow-400">
@@ -109,7 +109,7 @@ export default function DownsellPage() {
         </section>
 
         {/* Pricing & CTA Section */}
-        <section className="py-16 md:py-24 bg-gradient-to-r from-purple-900 to-purple-600">
+        <section id="oferta-final" className="py-16 md:py-24 bg-gradient-to-r from-purple-900 to-purple-600">
           <div className="container mx-auto px-4 text-center">
             <h3 className="text-2xl md:text-3xl font-bold text-yellow-400 mb-4 font-headline">OFERTA FINAL — ÚLTIMA OPORTUNIDADE!</h3>
             <p className="text-lg text-white mb-4">
@@ -124,7 +124,7 @@ export default function DownsellPage() {
               </div>
             </div>
             
-            <a href="#" className="w-full max-w-lg mx-auto block">
+            <a href="#oferta-final" className="w-full max-w-lg mx-auto block">
               <Button
                 size="lg"
                 className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-green-700 to-green-600 hover:from-green-800 hover:to-green-700 hover:scale-105 transition-transform duration-300 ease-in-out animate-pulse-subtle"
@@ -147,7 +147,7 @@ export default function DownsellPage() {
             </div>
              <div className="mt-12 flex justify-center">
                     <div className="w-full max-w-lg px-4">
-                       <a href="#" className="w-full">
+                       <a href="#oferta-final" className="w-full">
                           <Button
                             size="lg"
                             className="w-full h-16 text-lg md:text-xl font-bold uppercase text-white rounded-full bg-gradient-to-r from-green-700 to-green-600 hover:from-green-800 hover:to-green-700 hover:scale-105 transition-transform duration-300 ease-in-out"
