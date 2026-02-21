@@ -16,7 +16,7 @@ const offers = [
       hint: "product bottle"
     },
     oldPrice: "297,00",
-    price: "79,90",
+    price: "127,00",
     installments: "PARCELE EM ATÉ 12X",
     shipping: "Kit sem Frete Grátis",
     ctaText: "Comprar agora",
@@ -34,7 +34,7 @@ const offers = [
       hint: "product bottles"
     },
     oldPrice: "597,00",
-    price: "159,00",
+    price: "227,00",
     installments: "PARCELE EM ATÉ 12X",
     shipping: "Frete Grátis para todo o Brasil",
     ctaText: "Comprar agora",
@@ -52,7 +52,7 @@ const offers = [
       hint: "product bottles"
     },
     oldPrice: "997,00",
-    price: "239,00",
+    price: "397,00",
     installments: "PARCELE EM ATÉ 12X",
     shipping: "Frete Grátis para todo o Brasil",
     ctaText: "Comprar agora",
@@ -114,9 +114,9 @@ export function OfferSection() {
                   <p className="text-2xl font-bold text-destructive line-through decoration-destructive decoration-2 mb-2">
                     R$ {offer.oldPrice}
                   </p>
-                  <p className="text-sm text-gray-500">POR APENAS:</p>
-                  <p className="text-5xl font-extrabold text-primary my-1">
-                    <span className="text-3xl align-top">R$</span>{offer.price}
+                  <p className="text-sm text-gray-500 uppercase tracking-tighter">POR APENAS:</p>
+                  <p className="text-6xl font-extrabold text-accent my-1">
+                    <span className="text-3xl align-top mr-1">R$</span>{offer.price}
                   </p>
                   <p className="text-sm text-gray-500 font-semibold">{offer.installments}</p>
                 </div>
