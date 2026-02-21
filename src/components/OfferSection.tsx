@@ -21,7 +21,7 @@ const offers = [
     ctaText: "Comprar agora",
     isMostSold: false,
     badge: null,
-    checkoutUrl: "https://pay.youshop.com.br/VTRNGJDTQCDV0WIY?aff=UWI2CHHORXOKLABQ"
+    checkoutUrl: "https://ev.braip.com/ref?pl=pla810ro&ck=chew4z75&af=afiyd1q1mo"
   },
   {
     title: "COMPRE 2 LEVE 3",
@@ -38,7 +38,7 @@ const offers = [
     ctaText: "Comprar agora",
     isMostSold: true,
     badge: "MAIS VENDIDO",
-    checkoutUrl: "https://pay.youshop.com.br/JQPQARJKZ28ZK7JU?aff=UWI2CHHORXOKLABQ"
+    checkoutUrl: "https://ev.braip.com/ref?pl=plaqozyx&ck=chew4z75&af=afiyd1q1mo"
   },
   {
     title: "COMPRE 3 LEVE 5",
@@ -55,7 +55,7 @@ const offers = [
     ctaText: "Comprar agora",
     isMostSold: false,
     badge: "MAIS ECONÔMICO",
-    checkoutUrl: "https://pay.youshop.com.br/JN52TZNWT13RXTZU?aff=UWI2CHHORXOKLABQ"
+    checkoutUrl: "https://ev.braip.com/ref?pl=pla1qpzn&ck=chew4z75&af=afiyd1q1mo"
   },
 ];
 
