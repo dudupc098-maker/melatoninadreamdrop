@@ -115,7 +115,7 @@ export function OfferSection() {
                     R$ {offer.oldPrice}
                   </p>
                   <p className="text-sm text-gray-500 uppercase tracking-tighter">POR APENAS:</p>
-                  <p className="text-6xl font-extrabold text-accent my-1">
+                  <p className="text-6xl font-extrabold text-[#22c55e] my-1">
                     <span className="text-3xl align-top mr-1">R$</span>{offer.price}
                   </p>
                   <p className="text-sm text-gray-500 font-semibold">{offer.installments}</p>

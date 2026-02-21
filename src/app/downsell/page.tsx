@@ -70,7 +70,7 @@ export default function DownsellPage() {
         {/* Ebooks Section */}
         <section id="kit-emergencia" className="py-12 md:py-16 bg-card/50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl md:text-4xl font-bold text-center text-white mb-2 font-headline">Apresento o <span className="text-primary">Kit de Emergência do Sono</span></h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-center text-white mb-2 font-headline">Apresento o <span className="text-purple-500">Kit de Emergência do Sono</span></h2>
             <p className="text-center text-lg text-white/80 mb-12">Sua solução 100% digital para noites de sono perfeitas, com acesso instantâneo.</p>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 max-w-6xl mx-auto">
               {ebooks.map((ebook, index) => (
@@ -113,14 +113,14 @@ export default function DownsellPage() {
           <div className="container mx-auto px-4 text-center">
             <h3 className="text-2xl md:text-3xl font-bold text-yellow-400 mb-4 font-headline">OFERTA FINAL — ÚLTIMA OPORTUNIDADE!</h3>
             <p className="text-lg text-white mb-4">
-              Você está a um passo de sair e perder um material que normalmente custa <span className="line-through text-destructive">R$67,00</span>. Hoje, somente nesta página, você pode acessar tudo por apenas <span className="font-bold text-accent">R$19,90</span>.
+              Você está a um passo de sair e perder um material que normalmente custa <span className="line-through text-destructive">R$67,00</span>. Hoje, somente nesta página, você pode acessar tudo por apenas <span className="font-bold text-[#22c55e]">R$19,90</span>.
             </p>
             <div className="flex justify-center items-center gap-4 my-8">
               <span className="text-3xl md:text-4xl text-white/50 line-through">R$67,00</span>
               <ArrowRight className="h-8 w-8 text-yellow-400" />
               <div className="bg-yellow-400 text-purple-900 font-extrabold p-4 rounded-lg">
                 <span className="text-sm">SOMENTE NESTA PÁGINA:</span>
-                <p className="text-5xl md:text-6xl">R$19,90</p>
+                <p className="text-5xl md:text-6xl text-[#22c55e]">R$19,90</p>
               </div>
             </div>
             
