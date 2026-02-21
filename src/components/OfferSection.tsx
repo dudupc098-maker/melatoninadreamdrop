@@ -15,6 +15,7 @@ const offers = [
       alt: "1 pote de DreamDrop",
       hint: "product bottle"
     },
+    oldPrice: "297,00",
     price: "79,90",
     installments: "PARCELE EM ATÉ 12X",
     shipping: "Kit sem Frete Grátis",
@@ -32,6 +33,7 @@ const offers = [
       alt: "3 potes de DreamDrop",
       hint: "product bottles"
     },
+    oldPrice: "597,00",
     price: "159,00",
     installments: "PARCELE EM ATÉ 12X",
     shipping: "Frete Grátis para todo o Brasil",
@@ -49,6 +51,7 @@ const offers = [
       alt: "5 potes de DreamDrop",
       hint: "product bottles"
     },
+    oldPrice: "997,00",
     price: "239,00",
     installments: "PARCELE EM ATÉ 12X",
     shipping: "Frete Grátis para todo o Brasil",
@@ -108,6 +111,9 @@ export function OfferSection() {
                 </div>
                 
                 <div className="mb-6 w-full">
+                  <p className="text-2xl font-bold text-destructive line-through decoration-destructive decoration-2 mb-2">
+                    R$ {offer.oldPrice}
+                  </p>
                   <p className="text-sm text-gray-500">POR APENAS:</p>
                   <p className="text-5xl font-extrabold text-primary my-1">
                     <span className="text-3xl align-top">R$</span>{offer.price}
