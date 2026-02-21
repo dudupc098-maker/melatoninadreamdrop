@@ -11,7 +11,7 @@ const offers = [
     duration: "DURAÇÃO DE 1 MÊS",
     secondarySeal: "Valor Individual",
     image: { 
-      src: "https://i.imgur.com/TJh6elz.jpeg",
+      src: "https://nutraadslife.com.br/wp-content/uploads/2025/11/Melatonina-DreamDrop-1-1024x1024.webp",
       alt: "1 pote de Melaton Gummies",
       hint: "product bottle"
     },
@@ -28,7 +28,7 @@ const offers = [
     duration: "DURAÇÃO DE 3 MESES",
     secondarySeal: null,
     image: { 
-      src: "https://i.imgur.com/qGozJwh.png",
+      src: "https://nutraadslife.com.br/wp-content/uploads/2025/11/01-1024x1024.webp",
       alt: "3 potes de Melaton Gummies",
       hint: "product bottles"
     },
@@ -45,7 +45,7 @@ const offers = [
     duration: "DURAÇÃO DE 5 MESES",
     secondarySeal: null,
     image: { 
-      src: "https://i.imgur.com/Gb1kap8.png",
+      src: "https://nutraadslife.com.br/wp-content/uploads/2025/11/02-1024x1024.webp",
       alt: "5 potes de Melaton Gummies",
       hint: "product bottles"
     },
