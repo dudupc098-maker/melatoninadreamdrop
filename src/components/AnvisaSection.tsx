@@ -19,7 +19,7 @@ export function AnvisaSection() {
               SEGURANÇA E QUALIDADE APROVADAS PELA ANVISA.
             </h2>
             <p className="text-base text-white/80">
-              O Melaton Gummies é um suplemento 100% legalizado, com registro na Anvisa (Agência Nacional de Vigilância Sanitária), comprovando que sua fórmula atende aos mais altos padrões de segurança, pureza e eficácia.
+              O DreamDrop é um suplemento 100% legalizado, com registro na Anvisa (Agência Nacional de Vigilância Sanitária), comprovando que sua fórmula atende aos mais altos padrões de segurança, pureza e eficácia.
             </p>
           </div>
         </div>

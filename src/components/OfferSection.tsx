@@ -12,7 +12,7 @@ const offers = [
     secondarySeal: "Valor Individual",
     image: { 
       src: "https://nutraadslife.com.br/wp-content/uploads/2025/11/Melatonina-DreamDrop-1-1024x1024.webp",
-      alt: "1 pote de Melaton Gummies",
+      alt: "1 pote de DreamDrop",
       hint: "product bottle"
     },
     price: "79,90",
@@ -29,7 +29,7 @@ const offers = [
     secondarySeal: null,
     image: { 
       src: "https://nutraadslife.com.br/wp-content/uploads/2025/11/01-1024x1024.webp",
-      alt: "3 potes de Melaton Gummies",
+      alt: "3 potes de DreamDrop",
       hint: "product bottles"
     },
     price: "159,00",
@@ -46,7 +46,7 @@ const offers = [
     secondarySeal: null,
     image: { 
       src: "https://nutraadslife.com.br/wp-content/uploads/2025/11/02-1024x1024.webp",
-      alt: "5 potes de Melaton Gummies",
+      alt: "5 potes de DreamDrop",
       hint: "product bottles"
     },
     price: "239,00",
