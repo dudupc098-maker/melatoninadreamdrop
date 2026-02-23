@@ -68,7 +68,6 @@ export function OfferSection() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-yellow-400 mb-2 font-headline">Escolha seu kit ideal</h2>
-          <p className="text-lg text-white">Frete Grátis para <strong>todo o Brasil</strong>!</p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto items-start">
